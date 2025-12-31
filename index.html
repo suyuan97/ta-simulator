@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TA Simulator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>TA Simulator</h1>
+        <!-- <p class="subtitle">
+          Experience a semester from a Teaching Assistant's perspective
+        </p> -->
+      </header>
+
+      <!-- Contract Screen -->
+      <div id="contractScreen" class="screen">
+        <h2>TA Contract Offer</h2>
+        <div class="contract-content">
+          <p>
+            Congratulations! You've been offered a Teaching Assistant position
+            for the upcoming semester.
+          </p>
+          <p>The contract includes:</p>
+          <ul>
+            <li>192 allocated TA hours for the semester</li>
+            <li>15 weeks of teaching responsibilities</li>
+            <li>
+              Supporting student learning while managing your own workload
+            </li>
+          </ul>
+          <p>
+            To accept this position, please sign the contract by entering your
+            name below:
+          </p>
+          <div class="contract-signature">
+            <input
+              type="text"
+              id="playerNameInput"
+              placeholder="Enter your name"
+              maxlength="30"
+            />
+            <button id="signContractBtn" class="btn">Sign Contract</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Game Screen -->
+      <div id="gameScreen" class="screen" style="display: none">
+        <div class="week-header">
+          <p>Week <span id="currentWeek">1</span> / 15</p>
+        </div>
+
+        <div class="stats-box">
+          <div class="stats">
+            <span class="stat-label">TA hours:</span>
+            <span class="stat-value" id="statTaHours">192</span> |
+            <span class="stat-label">Student Learning:</span>
+            <span class="stat-value" id="statStudentLearning">50</span> |
+            <span class="stat-label">Energy:</span>
+            <span class="stat-value" id="statEnergy">50</span>
+          </div>
+        </div>
+
+        <div id="actionSection" class="section">
+          <p><strong>Choose your action this week:</strong></p>
+          <div id="actionsGrid">
+            <!-- Actions will be populated by JS -->
+          </div>
+        </div>
+
+        <div id="eventSection" class="section" style="display: none">
+          <p><strong>This week's events:</strong></p>
+          <div id="eventsContainer">
+            <!-- Events will be populated by JS -->
+          </div>
+          <div
+            id="eventContinueContainer"
+            style="display: none; margin-top: 20px; text-align: center"
+          >
+            <button id="eventContinueBtn" class="btn">Continue</button>
+          </div>
+        </div>
+
+        <div id="summarySection" class="section" style="display: none">
+          <p><strong>Week summary:</strong></p>
+          <div id="summaryContent"></div>
+          <div class="perspective-box">
+            <p>
+              <strong>Words among students:</strong>
+              <span id="studentView"></span>
+            </p>
+          </div>
+          <p>
+            <button id="nextWeekBtn" class="btn">Continue to next week</button>
+          </p>
+        </div>
+      </div>
+
+      <!-- Floating Item Decorations -->
+      <div id="floatingItems" class="floating-items">
+        <!-- Items will be populated by JS -->
+      </div>
+      <div id="itemTooltip" class="item-tooltip" style="display: none"></div>
+
+      <!-- End Screen -->
+      <div id="endScreen" class="screen" style="display: none">
+        <h2>Semester Complete</h2>
+        <div id="endingContent"></div>
+        <p><button id="restartBtn" class="btn">Start new semester</button></p>
+      </div>
+
+      <!-- Credits Footer -->
+      <footer class="credits-footer">
+        <p>
+          This game is built by
+          <a
+            href="https://suyuan97.github.io/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Suyuan Liu</a
+          >
+          using Cursor (Auto).
+        </p>
+        <p>
+          <a
+            href="https://ko-fi.com/syliu"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Buy me a ☕️ | ❤️ Support on Ko-fi</a
+          >
+        </p>
+      </footer>
+    </div>
+
+    <script src="game.js"></script>
+  </body>
+</html>

@@ -1,0 +1,546 @@
+[
+  {
+    "id": "extension_request_1",
+    "text": "A student emails at 11 PM the night before an assignment is due, asking for a 48-hour extension because they 'forgot' about it.",
+    "choices": [
+      {
+        "text": "Grant the extension",
+        "effects": {
+          "energy": -8,
+          "taHours": -5
+        },
+        "feedback": "The student is grateful, but you're staying up late to adjust your grading schedule."
+      },
+      {
+        "text": "Politely decline, citing the late notice",
+        "effects": {
+          "studentLearning": -3,
+          "energy": -2
+        },
+        "feedback": "You maintain your boundaries, but the student seems frustrated and less engaged."
+      },
+      {
+        "text": "Offer a 24-hour extension with a late penalty",
+        "effects": {
+          "taHours": -3,
+          "energy": -3
+        },
+        "feedback": "A compromise that takes some time to coordinate, but feels fair to everyone."
+      }
+    ]
+  },
+  {
+    "id": "grade_dispute",
+    "text": "A student challenges their grade on a problem, insisting their answer is correct. You review it and find they misunderstood the question.",
+    "choices": [
+      {
+        "text": "Spend 30 minutes explaining in detail",
+        "effects": {
+          "studentLearning": 5,
+          "taHours": -8,
+          "energy": -5
+        },
+        "feedback": "The student finally understands, but you've spent way more time than planned."
+      },
+      {
+        "text": "Quickly point them to the rubric",
+        "effects": {
+          "taHours": -2,
+          "studentLearning": -2,
+          "energy": 2
+        },
+        "feedback": "Efficient, but the student still seems confused. You save time but feel a bit guilty."
+      },
+      {
+        "text": "Offer to meet during office hours",
+        "effects": {
+          "taHours": -5,
+          "studentLearning": 3,
+          "energy": -2
+        },
+        "feedback": "A good middle ground. The student appreciates the offer, and you can plan your time better."
+      }
+    ]
+  },
+  {
+    "id": "unclear_instructions",
+    "text": "Half the class is confused about an assignment because the professor's instructions were vague. Students are flooding your inbox.",
+    "choices": [
+      {
+        "text": "Create a detailed clarification document",
+        "effects": {
+          "studentLearning": 8,
+          "taHours": -12,
+          "energy": -6
+        },
+        "feedback": "Students finally understand the assignment, but you've spent hours creating materials that should have been provided."
+      },
+      {
+        "text": "Answer questions as they come",
+        "effects": {
+          "taHours": -8,
+          "energy": -8,
+          "studentLearning": 2
+        },
+        "feedback": "You're constantly interrupted, answering the same questions repeatedly. It's exhausting."
+      },
+      {
+        "text": "Forward everything to the professor",
+        "effects": {
+          "taHours": -2,
+          "energy": -3,
+          "studentLearning": -5
+        },
+        "feedback": "You pass the buck, but students are frustrated with the delay and unclear instructions."
+      }
+    ]
+  },
+  {
+    "id": "group_project_conflict",
+    "text": "A group project team is falling apart. One member isn't contributing, and the others want them removed.",
+    "choices": [
+      {
+        "text": "Mediate the conflict personally",
+        "effects": {
+          "studentLearning": 5,
+          "taHours": -10,
+          "energy": -11
+        },
+        "feedback": "You help resolve the conflict, but it takes hours of emotional labor and leaves you drained."
+      },
+      {
+        "text": "Refer them to the professor",
+        "effects": {
+          "taHours": -3,
+          "energy": 2,
+          "studentLearning": -2
+        },
+        "feedback": "You delegate appropriately, but the group feels unsupported and the conflict drags on."
+      },
+      {
+        "text": "Provide a conflict resolution framework",
+        "effects": {
+          "taHours": -6,
+          "studentLearning": 3,
+          "energy": -2
+        },
+        "feedback": "You give them tools to work it out themselves. Some groups use it well, others don't."
+      }
+    ]
+  },
+  {
+    "id": "late_night_email",
+    "text": "You receive an email at 2 AM from a student asking about tomorrow's quiz. They seem anxious.",
+    "choices": [
+      {
+        "text": "Reply immediately to help",
+        "effects": {
+          "studentLearning": 3,
+          "energy": -16,
+          "taHours": -2
+        },
+        "feedback": "Students seem to appreciate your help, but you need to stay up late to catch up with work."
+      },
+      {
+        "text": "Wait until morning to reply",
+        "effects": {
+          "energy": 2,
+          "studentLearning": -1
+        },
+        "feedback": "You get better sleep, but the student's anxiety might have increased overnight."
+      },
+      {
+        "text": "Set an auto-reply about email hours",
+        "effects": {
+          "energy": 3,
+          "taHours": -3,
+          "studentLearning": -2
+        },
+        "feedback": "You establish boundaries, but some students find it impersonal and less helpful."
+      }
+    ]
+  },
+  {
+    "id": "accessibility_request",
+    "text": "A student requests accommodations that require significant material modifications. The disability services office is slow to respond.",
+    "choices": [
+      {
+        "text": "Make accommodations yourself immediately",
+        "effects": {
+          "studentLearning": 6,
+          "taHours": -15,
+          "energy": -15
+        },
+        "feedback": "The student gets the help they need, but you're doing work that should be institutional responsibility."
+      },
+      {
+        "text": "Wait for official documentation",
+        "effects": {
+          "energy": 2,
+          "studentLearning": -5,
+          "taHours": -1
+        },
+        "feedback": "You follow protocol, but the student falls behind while waiting for bureaucracy to catch up."
+      },
+      {
+        "text": "Provide temporary accommodations while waiting",
+        "effects": {
+          "studentLearning": 4,
+          "taHours": -8,
+          "energy": -7
+        },
+        "feedback": "You find a middle ground, but it requires extra work and you worry about doing it 'right'."
+      }
+    ]
+  },
+  {
+    "id": "supervisor_extra_work",
+    "text": "Your supervisor asks you to take on an additional section or help with a last-minute project.",
+    "choices": [
+      {
+        "text": "Say yes immediately",
+        "effects": {
+          "taHours": -20,
+          "energy": -22,
+          "studentLearning": 2
+        },
+        "feedback": "Your supervisor is pleased, but you're now stretched impossibly thin across multiple responsibilities."
+      },
+      {
+        "text": "Negotiate for reduced hours elsewhere",
+        "effects": {
+          "taHours": -10,
+          "energy": -5,
+          "studentLearning": 1
+        },
+        "feedback": "You find a compromise, but it means cutting corners elsewhere and feeling like you're letting someone down."
+      },
+      {
+        "text": "Politely decline",
+        "effects": {
+          "energy": 3,
+          "studentLearning": -2
+        },
+        "feedback": "You protect your boundaries, but worry about how this might affect future opportunities or relationships."
+      }
+    ]
+  },
+  {
+    "id": "emotional_labor_1",
+    "text": "A student comes to office hours visibly distressed about their performance. They need emotional support, not just academic help.",
+    "choices": [
+      {
+        "text": "Spend extra time listening and supporting",
+        "effects": {
+          "studentLearning": 4,
+          "energy": -15,
+          "taHours": -8
+        },
+        "feedback": "The student feels heard and supported, but you're emotionally drained and behind on other work."
+      },
+      {
+        "text": "Refer them to counseling services",
+        "effects": {
+          "energy": 1,
+          "taHours": -2,
+          "studentLearning": -1
+        },
+        "feedback": "You direct them to appropriate resources, but they seem disappointed you couldn't help more directly."
+      },
+      {
+        "text": "Balance support with academic focus",
+        "effects": {
+          "studentLearning": 2,
+          "taHours": -5,
+          "energy": -7
+        },
+        "feedback": "You try to help while staying in your lane, but it feels like you're not doing enough for either."
+      }
+    ]
+  },
+  {
+    "id": "plagiarism_case",
+    "text": "You discover clear plagiarism in a student's assignment. This requires documentation and a difficult conversation.",
+    "choices": [
+      {
+        "text": "Report it immediately to the professor",
+        "effects": {
+          "energy": 2,
+          "taHours": -8,
+          "studentLearning": -2
+        },
+        "feedback": "You follow protocol, but the documentation process is time-consuming and the student feels betrayed."
+      },
+      {
+        "text": "Give the student a chance to explain",
+        "effects": {
+          "taHours": -5,
+          "energy": -6,
+          "studentLearning": 1
+        },
+        "feedback": "The conversation is awkward and draining. Sometimes they have a good explanation, sometimes they don't."
+      },
+      {
+        "text": "Issue a warning and require resubmission",
+        "effects": {
+          "taHours": -10,
+          "energy": -4,
+          "studentLearning": 0
+        },
+        "feedback": "You handle it yourself, but it takes hours to document and you're not sure if you're being too lenient or too harsh."
+      }
+    ]
+  },
+  {
+    "id": "tech_issues",
+    "text": "The learning management system crashes right before a major deadline. Students are panicking and you're getting dozens of emails.",
+    "choices": [
+      {
+        "text": "Manually accept all submissions via email",
+        "effects": {
+          "studentLearning": 5,
+          "taHours": -15,
+          "energy": -15
+        },
+        "feedback": "Students are relieved, but you spend hours organizing emails and tracking submissions manually."
+      },
+      {
+        "text": "Wait for the system to come back online",
+        "effects": {
+          "taHours": -3,
+          "studentLearning": -5,
+          "energy": -5
+        },
+        "feedback": "You wait, but students panic and flood your inbox anyway. The system comes back, but trust is damaged."
+      },
+      {
+        "text": "Extend the deadline and communicate clearly",
+        "effects": {
+          "energy": 1,
+          "taHours": -5,
+          "studentLearning": 2
+        },
+        "feedback": "You manage expectations well, but some students still complain and you have to adjust your grading timeline."
+      }
+    ]
+  },
+  {
+    "id": "curve_request",
+    "text": "After a difficult exam, students are asking for a curve. The class average is 68%, which is low but not unprecedented.",
+    "choices": [
+      {
+        "text": "Advocate for a curve to the professor",
+        "effects": {
+          "studentLearning": 3,
+          "taHours": -5,
+          "energy": -5
+        },
+        "feedback": "Students are happy, but you spend time justifying it and worry about grade inflation."
+      },
+      {
+        "text": "Explain why curves aren't always fair",
+        "effects": {
+          "energy": 2,
+          "studentLearning": -3,
+          "taHours": -1
+        },
+        "feedback": "You explain the reasoning, but students see you as unsympathetic and less willing to help."
+      },
+      {
+        "text": "Suggest extra credit opportunities instead",
+        "effects": {
+          "taHours": -8,
+          "studentLearning": 4,
+          "energy": -4
+        },
+        "feedback": "It's a good compromise, but creating and grading extra credit takes significant time."
+      }
+    ]
+  },
+  {
+    "id": "overprepared_student",
+    "text": "One student is doing exceptionally well and asking for advanced material. Others are struggling with basics.",
+    "choices": [
+      {
+        "text": "Create advanced materials for them",
+        "effects": {
+          "studentLearning": 5,
+          "taHours": -12,
+          "energy": -6
+        },
+        "feedback": "The advanced student is thrilled, but you've created extra work while others still need basic help."
+      },
+      {
+        "text": "Suggest they help struggling classmates",
+        "effects": {
+          "studentLearning": 4,
+          "taHours": -5,
+          "energy": 1
+        },
+        "feedback": "Peer teaching helps everyone, but you still need to monitor and support the process."
+      },
+      {
+        "text": "Refer them to the professor for advanced work",
+        "effects": {
+          "taHours": -2,
+          "energy": 2,
+          "studentLearning": -1
+        },
+        "feedback": "You redirect appropriately, but the student seems disappointed you couldn't help more."
+      }
+    ]
+  },
+  {
+    "id": "holiday_weekend",
+    "text": "A major assignment is due right after a holiday weekend. Students are asking for extensions, citing travel plans.",
+    "choices": [
+      {
+        "text": "Grant extensions to everyone who asks",
+        "effects": {
+          "energy": -8,
+          "taHours": -10,
+          "studentLearning": 2
+        },
+        "feedback": "Students are grateful, but now you have a chaotic grading schedule with staggered deadlines."
+      },
+      {
+        "text": "Hold firm to the original deadline",
+        "effects": {
+          "energy": 2,
+          "studentLearning": -3,
+          "taHours": -1
+        },
+        "feedback": "You maintain consistency, but some students submit rushed work or miss the deadline entirely."
+      },
+      {
+        "text": "Move the deadline before the holiday",
+        "effects": {
+          "taHours": -5,
+          "energy": 1,
+          "studentLearning": 1
+        },
+        "feedback": "It's a reasonable solution, but you have to grade everything before your own holiday plans."
+      }
+    ]
+  },
+  {
+    "id": "peer_review_drama",
+    "text": "Students are complaining about peer review feedback being too harsh or too lenient. The process is breaking down.",
+    "choices": [
+      {
+        "text": "Review and moderate all feedback yourself",
+        "effects": {
+          "studentLearning": 6,
+          "taHours": -20,
+          "energy": -17
+        },
+        "feedback": "The feedback quality improves dramatically, but you've essentially doubled your grading workload."
+      },
+      {
+        "text": "Provide clearer guidelines and let them handle it",
+        "effects": {
+          "taHours": -8,
+          "studentLearning": 3,
+          "energy": -4
+        },
+        "feedback": "You give better instructions, but some groups still struggle and you end up mediating anyway."
+      },
+      {
+        "text": "Cancel peer review and grade everything yourself",
+        "effects": {
+          "taHours": -15,
+          "energy": -8,
+          "studentLearning": 2
+        },
+        "feedback": "You take control, but now you're grading everything and students miss the learning opportunity."
+      }
+    ]
+  },
+  {
+    "id": "personal_crisis",
+    "text": "You're dealing with a personal issue (family, health, etc.) but the semester doesn't stop. Students still need you.",
+    "choices": [
+      {
+        "text": "Push through and maintain everything",
+        "effects": {
+          "energy": -30,
+          "taHours": -5,
+          "studentLearning": -3
+        },
+        "feedback": "You keep everything running, but you're completely exhausted and the quality of your work suffers."
+      },
+      {
+        "text": "Ask for help from supervisor/colleagues",
+        "effects": {
+          "energy": 3,
+          "taHours": -2,
+          "studentLearning": -2
+        },
+        "feedback": "You get support, but it's hard to ask and you worry about being seen as unreliable."
+      },
+      {
+        "text": "Reduce some responsibilities temporarily",
+        "effects": {
+          "energy": 5,
+          "studentLearning": -5,
+          "taHours": 5
+        },
+        "feedback": "You take care of yourself, but students notice the reduced support and some fall behind."
+      }
+    ]
+  },
+  {
+    "id": "student_gift_1",
+    "text": "A student stops by after office hours and hands you a small gift.",
+    "autoGrant": true,
+    "item": "chocolate_donut"
+  },
+  {
+    "id": "student_thank_you",
+    "text": "A student you helped extensively earlier in the semester finds you to say thank you.",
+    "autoGrant": true,
+    "item": "thank_you_card"
+  },
+  {
+    "id": "coffee_gift",
+    "text": "A student brings you coffee during a particularly long office hours session.",
+    "autoGrant": true,
+    "item": "coffee"
+  },
+  {
+    "id": "friend_support",
+    "text": "A friend notices you're stressed and offers some support.",
+    "autoGrant": true,
+    "item": "stress_ball"
+  },
+  {
+    "id": "supervisor_recognition",
+    "text": "Your supervisor sends an email recognizing your hard work this semester.",
+    "autoGrant": true,
+    "item": "supervisor_praise"
+  },
+  {
+    "id": "student_art",
+    "text": "A student gives you a drawing they made during a particularly boring lecture.",
+    "autoGrant": true,
+    "item": "student_drawing"
+  },
+  {
+    "id": "office_hours_food",
+    "text": "Students bring leftover pizza to share during a long office hours session.",
+    "autoGrant": true,
+    "item": "leftover_pizza"
+  },
+  {
+    "id": "family_check_in",
+    "text": "Your family sends you a photo and message checking in on how you're doing.",
+    "autoGrant": true,
+    "item": "family_photo"
+  },
+  {
+    "id": "colleague_note",
+    "text": "A fellow TA leaves a sticky note on your desk with an encouraging message.",
+    "autoGrant": true,
+    "item": "sticky_note"
+  }
+]
